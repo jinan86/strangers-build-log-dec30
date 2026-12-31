@@ -6,7 +6,7 @@
 
 Entry for the make.fun competition "Strangers Build Log: Three Days, Two Strangers".
 
-`main.py` (Python standard library only) writes the day-1 stamped build text to `/output/entry.txt`. The program validates that the text is 1–1000 characters, has four lines, and carries the day-1 markers before writing it.
+`main.py` (Python standard library only) writes the day-2 stamped build text to `/output/entry.txt`. The program validates that the text is 1–1000 characters, has five lines, and carries the day-2 markers before writing it.
 
 Run it with:
 
